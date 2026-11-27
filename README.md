@@ -16,7 +16,8 @@ Cada semana trae **resumen**, **flashcards** y **quiz** con explicación. Ademá
 
 ## Usarla
 - Abre `docs/index.html` en el navegador (funciona sin internet), o
-- Activa GitHub Pages: *Settings → Pages → Branch `main` / carpeta `/docs`*.
+- Activa GitHub Pages: *Settings → Pages → Branch `main` / carpeta `/docs`*, o
+- Despliega en Vercel: `vercel.json` ya indica que la app está en `docs/`.
 
 ## Editar el contenido
 Todo el contenido está en `src/data.js`. Después de editar, ejecuta `python3 build.py` para regenerar `docs/index.html`.
